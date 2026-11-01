@@ -104,5 +104,6 @@ payload:
   - DOMAIN-SUFFIX,hostloc.com
   #Twitch
   - DOMAIN-KEYWORD,twitch
+  - DOMAIN-SUFFIX,twitch.tv
   # windows VirtIO驱动
   #- DOMAIN-SUFFIX,fedorapeople.org
