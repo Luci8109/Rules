@@ -102,5 +102,7 @@ payload:
   - DOMAIN-SUFFIX,linux.do
   #hostloc
   - DOMAIN-SUFFIX,hostloc.com
+  # Greasy Fork
+  - DOMAIN-SUFFIX,greasyfork.org
   # windows VirtIO驱动
   #- DOMAIN-SUFFIX,fedorapeople.org
