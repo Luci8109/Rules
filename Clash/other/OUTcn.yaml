@@ -2,10 +2,11 @@ payload:
   # > 内容：强制代理
   # 翔佬
   - DOMAIN-SUFFIX,20120714.xyz
-  # 观影
+  # 影视站点
   - DOMAIN-SUFFIX,教父.com
   - DOMAIN-SUFFIX,xn--wcv59z.com
   - DOMAIN-SUFFIX,hgeme.com
+  - DOMAIN-SUFFIX,hdhaven.com
   # TMDB相关
   - DOMAIN-SUFFIX,themoviedb.org
   - DOMAIN-SUFFIX,thetvdb.com
