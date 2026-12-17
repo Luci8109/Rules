@@ -105,5 +105,8 @@ payload:
   - DOMAIN-SUFFIX,hostloc.com
   # Greasy Fork
   - DOMAIN-SUFFIX,greasyfork.org
+  # 芯幻&NeoSekai
+  - DOMAIN-SUFFIX,neosek.ai
+  - DOMAIN-SUFFIX,neohent.ai
   # windows VirtIO驱动
   #- DOMAIN-SUFFIX,fedorapeople.org
